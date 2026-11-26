@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.env
+.ipynb_checkpoints/
+
+# Project data and models
+data/raw/
+data/processed/
+*.mp4
+*.wav
+*.pt
+*.h5
+
+# OS / editor
+.DS_Store
+.vscode/
